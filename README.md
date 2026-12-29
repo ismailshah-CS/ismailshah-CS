@@ -38,5 +38,5 @@
 
 #### Open Source Contributions
 
-- **[@mohmad-dev/bidi-guard](https://github.com/mohmad-dev/bidi-guard)** ([PR #21](https://github.com/mohmad-dev/bidi-guard/pull/21)) — Added `.ejs` template scanning with quote-aware tag masking and test coverage
+- **[@mohmad-dev/bidi-guard](https://github.com/mohmad-dev/bidi-guard)** ([PR #21](https://github.com/mohmad-dev/bidi-guard/pull/21), [PR #23](https://github.com/mohmad-dev/bidi-guard/pull/23)) — Added `.ejs` and `.liquid` template scanning with quote-aware tag masking and test coverage
 - **[skyahiya-16/GameForge](https://github.com/skyahiya-16/GameForge)** ([PR #1](https://github.com/skyahiya-16/GameForge/pull/1)) — Added olive-phosphor UI, UAL2 models, footsteps/SFX, game HUD, and high scores
