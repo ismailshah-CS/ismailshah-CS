@@ -33,3 +33,10 @@
 - **Best Academic Performer** — Certificate in Computer Hardware & Networking (CHN), K J Somaiya Private ITI
 - **Trainee Engineer (Computer Department)** — Managed 30+ lab workstations, multi-OS deployments, and LAN infrastructure with 99%+ uptime
 - **Student In-Charge & Core Organizer** — Intra-College Hackathon, S.I.W.S. College (2026)
+
+---
+
+#### Open Source Contributions
+
+- **[@mohmad-dev/bidi-guard](https://github.com/mohmad-dev/bidi-guard)** ([PR #21](https://github.com/mohmad-dev/bidi-guard/pull/21)) — Added `.ejs` template scanning with quote-aware tag masking and test coverage
+- **[skyahiya-16/GameForge](https://github.com/skyahiya-16/GameForge)** ([PR #1](https://github.com/skyahiya-16/GameForge/pull/1)) — Added olive-phosphor UI, UAL2 models, footsteps/SFX, game HUD, and high scores
