@@ -21,11 +21,4 @@ I study Computer Science in Mumbai and spend most of my time building practical 
 
 ---
 
-<p align="left">
-  <a href="https://ismailshah.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-13261f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/ismail-shah-b179b5420">
-    <img src="https://img.shields.io/badge/LinkedIn-1b4332?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-13261f?style=for-the-badge&logo=vercel&logoColor=white)](https://ismailshah.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1b4332?style=for-the-badge)](https://www.linkedin.com/in/ismail-shah-b179b5420)
