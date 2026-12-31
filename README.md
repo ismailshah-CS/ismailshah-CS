@@ -1,17 +1,31 @@
-### Ismail Shah
+### Hey, I'm Ismail 👋
 
-Computer Science · Web apps, Python automation, and Android tools — Mumbai.
+I study Computer Science in Mumbai and spend most of my time building practical software — mostly full-stack web apps, Python automation, and Android tools.
 
-`JavaScript` · `TypeScript` · `Python` · `React` · `Node.js` · `Django` · `SQL`
+---
 
-**Things I build**
-- [CampusBeam](https://campus-beam.pages.dev/) — P2P file sharing over WebRTC with 6-digit pairing
-- [NIKAR](https://github.com/ismailshah-CS/Nikar) — Android fitness and GPS run tracker
-- [BroCode Vault](https://brocode108.vercel.app) — Shared college notes and lab archive
-- [EchoNote](https://github.com/ismailshah-CS/echonote) — Windows task and timer companion
+#### Selected Work
 
-**Open source**
-- [@mohmad-dev/bidi-guard](https://github.com/mohmad-dev/bidi-guard) — EJS and Liquid template scanning ([PR #21](https://github.com/mohmad-dev/bidi-guard/pull/21), [PR #23](https://github.com/mohmad-dev/bidi-guard/pull/23))
-- [skyahiya-16/GameForge](https://github.com/skyahiya-16/GameForge) — UI, 3D assets, and game audio ([PR #1](https://github.com/skyahiya-16/GameForge/pull/1))
+| Project | What it is |
+| :--- | :--- |
+| **[CampusBeam](https://campus-beam.pages.dev/)** | Peer-to-peer file sharing over WebRTC with quick 6-digit pairing |
+| **[NIKAR](https://github.com/ismailshah-CS/Nikar)** | Android fitness and GPS run tracking app |
+| **[BroCode Vault](https://brocode108.vercel.app)** | Shared college notes and lab archive for students |
+| **[EchoNote](https://github.com/ismailshah-CS/echonote)** | Lightweight Windows task and focus timer companion |
 
-[Portfolio](https://ismailshah.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ismail-shah-b179b5420)
+---
+
+#### Everyday Stack
+
+`TypeScript` · `JavaScript` · `Python` · `React` · `Node.js` · `Django` · `SQL`
+
+---
+
+<p align="left">
+  <a href="https://ismailshah.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-13261f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/ismail-shah-b179b5420">
+    <img src="https://img.shields.io/badge/LinkedIn-1b4332?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
